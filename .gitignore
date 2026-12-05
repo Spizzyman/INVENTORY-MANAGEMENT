@@ -1,0 +1,12 @@
+# Ignore large raw M5 Kaggle datasets
+sales_train_validation.csv
+sell_prices.csv
+calendar.csv
+*.zip
+
+# Ignore Jupyter and Python system files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

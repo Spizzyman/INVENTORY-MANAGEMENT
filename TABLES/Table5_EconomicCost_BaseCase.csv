@@ -1,0 +1,5 @@
+Model,Total_Base_Cost_USD
+pred_ets,3192.4636049455758
+pred_sarima,3705.137197808219
+pred_xgb,2553.550230851286
+pred_lstm,8887.27834998014

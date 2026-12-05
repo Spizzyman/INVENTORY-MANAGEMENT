@@ -1,0 +1,4 @@
+Hypothesis,Test,Statistic,p-value,Conclusion
+H1: ML Accuracy Superiority,Wilcoxon Signed-Rank,15088.0,0.0018084694472445294,Significant (Reject H0)
+H2: Economic Cost Optimization,Wilcoxon Signed-Rank,15720.0,0.008135265296994282,Significant (Reject H0)
+H3: Volatility Stratum Interaction,Mann-Whitney U,6823.0,0.004617712827092391,Significant (Reject H0)

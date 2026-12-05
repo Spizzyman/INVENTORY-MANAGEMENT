@@ -1,0 +1,12 @@
+#### 2. `requirements.txt`
+```text
+pandas
+numpy
+scikit-learn
+statsmodels
+pmdarima
+xgboost
+tensorflow
+scipy
+matplotlib
+seaborn
