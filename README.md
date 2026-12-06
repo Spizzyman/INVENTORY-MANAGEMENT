@@ -54,7 +54,5 @@ An end-to-end empirical pipeline evaluating whether machine learning and deep le
 **Mosopefoluwa Adedeji** — *TheAnalyst Team*  
 Data Analytics & Machine Learning | Retail Demand Forecasting & Inventory Optimization
 
-![TheAnalyst Signature](assets/TheAnalyst%20Signature.png)
-
 [![GitHub](https://img.shields.io/badge/GitHub-Spizzyman-181717?style=flat&logo=github)](https://github.com/Spizzyman)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/spizzytheanalyst/)
